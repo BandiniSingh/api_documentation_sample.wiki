@@ -26,4 +26,51 @@ Your API keys carry many privileges, so be sure to keep them secure! Do not shar
 ## Functionality
 ### What can you do with Stripe API
 
+## Balance
+use balance request to find the amount available in your account
 
+`GET `operation is only possible for this request!
+End point for this operation:
+
+`{{baseUrl}}/v1/balance`
+
+Responses will return standard code:
+
+Response Code: `200 OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ]
+    }
+}`
