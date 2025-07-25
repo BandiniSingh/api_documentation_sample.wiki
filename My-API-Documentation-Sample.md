@@ -34,6 +34,8 @@ End point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
+### Responses
+
 Responses will return standard code:
 
 Response Code: `200 OK`
@@ -74,3 +76,6 @@ Response Code: `200 OK`
         ]
     }
 }`
+
+
+### Parameters
